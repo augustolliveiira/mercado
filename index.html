@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+        <script>
+            // ALTERE O LINK PARA A PÁGINA QUE QUISER MOSTRAR QUANDO O USUÁRIO TENTAR SAIR
+            const link = 'https://semanaconsumidor.shop/roleta';
+          
+            function setBackRedirect(url) {
+              let urlBackRedirect = url;
+              urlBackRedirect = urlBackRedirect =
+                urlBackRedirect.trim() +
+                (urlBackRedirect.indexOf('?') > 0 ? '&' : '?') +
+                document.location.search.replace('?', '').toString();
+          
+              history.pushState({}, '', location.href);
+              history.pushState({}, '', location.href);
+              history.pushState({}, '', location.href);
+          
+              window.addEventListener('popstate', () => {
+                console.log('onpopstate', urlBackRedirect);
+                setTimeout(() => {
+                  location.href = urlBackRedirect;
+                }, 1);
+              });
+            }
+          
+            setBackRedirect(link);
+          </script>
+  
+  
+    <script>
+    var timer = setInterval(function () {
+        const location = new URL(document.location.href);
+        const fields = ["src", "sck", "utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+        var links = document.getElementsByTagName("a");
+
+        for (var i = 0, n = links.length; i < n; i++) {
+            if (links[i].href.includes("#")) continue;
+            if (links[i].href) {
+                let link = new URL(links[i].href);
+                fields.forEach(field => {
+                    if (location.searchParams.get(field))
+                        link.searchParams.set(field, location.searchParams.get(field));
+                });
+                let href = link.href;
+                links[i].href = href;
+            }
+        }
+    }, 500);
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <link rel="stylesheet" href="css/52u6zj1QYp6T.css">
+    <link rel="stylesheet" href="css/z9hOawuS46KE.css">
+
+    <link rel="icon" href="images/GBpJaDIQa7Ne.png" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://xn--resgateseupremiomaro-m1b.site/mercadolivre/images/favico.jpg">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+    <title>Semana do consumidor Mercado Livre</title>
+    <script>
+        function onLoad() {
+            var links = document.getElementsByTagName("a");
+
+            for (var i = 0, n = links.length; i < n; i++) {
+            if (links[i].href.includes("#")) {
+                continue;
+            }
+
+            var href =
+                links[i].href.trim() +
+                (links[i].href.indexOf("?") > 0 ? "&" : "?") +
+                document.location.search.replace("?", "").toString();
+            links[i].href = href;
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", onLoad);
+    </script>
+</head>
+<body>
+
+
+
+
+    <nav class="navbar" style="padding-top: 15px; margin-bottom: 5px; display: flex; align-items: center; justify-content: space-between; background-color: #ffe600;">
+    <div class="menu-icon" style="padding-left: 3%;">
+        <img src="images/GBpJaDIQa7Ne.png" style="height: 5vh;" alt="Logo Central Vivara">
+    </div>
+
+<!--     <div class="logo-central">
+        <img src="images/black1.png" alt="Black Friday Campeã" style="height: 5.89vh;">
+    </div> -->
+
+    <div class="menu-icon" style="padding-right: 3%;">
+        <span class="material-symbols-outlined" style="font-size: 30px; padding-right: 10px; color: white">menu</span>
+    </div>
+</nav>
+
+
+    <div class="pergunta"> 
+
+        <!--------------------- Barra de progresso --------------------->
+
+        <div style="padding-bottom: 20px;"></div>
+
+        <div id="respondaeganhe" class="respondaeganhe">
+            <p style="font-family: 'GellixSemiBold';">Responda e ganhe!</p>
+        </div>
+
+        <div id="barradeprogresso" class="container" style="padding-bottom: 5px;">
+            <div class="progress-bar-container">
+                <div class="progress-bar">
+                    <div class="progress" id="progress" style="width: 16.6667%;"></div>
+                </div>
+                <div class="progress-text" id="progress-text">17 %</div>
+            </div>
+        </div>
+
+
+        <!--------------------- Pergunta 1 --------------------->
+
+        <div id="p1">
+    <img src="images/3sT1WqQ4hr0j.webp" style="width: 90%; display: flex; margin: 0 auto; border-radius: 15px;">
+    <p class="pergunta_title">Como você avaliaria a experiência de compra no Mercado Livre em nosso site?</p>
+    <ul class="quiz-options">
+        <li><button>Muito fácil</button></li>
+        <li><button>Fácil</button></li>
+        <li><button>Moderadamente fácil</button></li>
+        <li><button>Difícil</button></li>
+    </ul>
+</div>
+
+        <!--------------------- Pergunta 2 --------------------->
+
+        <div id="p2" style="display: none">
+    <img src="images/Fyj7u3TCVU2h.jpg" style="width: 90%; display: flex; margin: 0 auto; border-radius: 15px;">
+    <p class="pergunta_title">Qual é sua opinião sobre a variedade de produtos disponíveis no Mercado Livre?</p>
+    <ul class="quiz-options">
+        <li><button>Excelentes</button></li>
+        <li><button>Boa</button></li>
+        <li><button>Aceitavel</button></li>
+        <li><button>Insatisfatória</button></li>
+    </ul>
+</div>
+
+
+        <!--------------------- Pergunta 3 --------------------->
+
+        <div id="p3" style="display: none">
+    <img src="images/zFy0EYKPP9n8.jpg" style="width: 90%; display: flex; margin: 0 auto; border-radius: 15px;">
+    <p class="pergunta_title">Como você classificaria a eficiência da entrega dos produtos comprados no Mercado Livre?</p>
+    <ul class="quiz-options">
+        <li><button>Rápido</button></li>
+        <li><button>Aceitável</button></li>
+        <li><button>Lenta</button></li>
+        <li><button>So compro na Loja</button></li>
+    </ul>
+</div>
+
+
+        <!--------------------- Pergunta 4 --------------------->
+
+        <div id="p4" style="display: none">
+    <img src="images/u1yLaM9lmmlU.jpg" style="width: 90%; display: flex; margin: 0 auto; border-radius: 15px;">
+    <p class="pergunta_title">Em relação ao atendimento ao cliente do Mercado Livre, como você descreveria?</p>
+    <ul class="quiz-options">
+        <li><button>Excelente</button></li>
+        <li><button>Bom</button></li>
+        <li><button>Regular</button></li>
+        <li><button>Insatisfatório</button></li>
+    </ul>
+</div>
+
+        <!--------------------- Pergunta 5 --------------------->
+
+        <div id="p5" style="display: none">
+    <img src="images/zR2glI7rQamc.jpg" style="width: 90%; display: flex; margin: 0 auto; border-radius: 15px;">
+    <p class="pergunta_title">Por onde você conheceu o Mercado Livre?</p>
+    <ul class="quiz-options">
+        <li><button>Pelo instagram</button></li>
+        <li><button>Pelo tiktok</button></li>
+        <li><button>Pelo Facebook</button></li>
+        <li><button>Minha cidade</button></li>
+    </ul>
+</div>
+
+
+        <!--------------------- Receber de Graça --------------------->
+
+        <div id="p6" style="display: none">
+        <div class="respondaeganhe">
+            <p style="font-family: 'GellixSemiBold';">Parabéns!</p>
+        </div>
+
+          <img src="images/jHDw4Gyx6LIJ.jpg" style="width: 90%; display: flex; margin: 0 auto; border-radius: 15px;">
+          
+
+          <p style="padding: 25px;">
+            Como forma de agradecimento, você ganhou <strong>um acesso grátis a nossa promoção "do Mercado Livre" nele você pode escolher rodar 2 vezes a roleta, aproveite!</strong>
+
+            <br><br>
+            Esperamos que você aproveite ao máximo cada produto e que eles tragam ainda mais diversão para você e sua família.
+            <br><br>
+
+          </p>
+      </div>
+
+
+
+
+
+        <!--------------------- Botão de seguir --------------------->
+    
+        <div class="question-container">
+                <div class="question" id="question1" style="display:none;"></div>
+                <div class="question" id="question2" style="display:none;"></div>
+                <div class="question" id="question3" style="display:none;"></div>
+                <div class="question" id="question4" style="display:none;"></div>
+                <div class="question" id="question5" style="display:none;"></div>
+                <div class="question" id="question6" style="display:none;"></div>
+        </div>
+
+        <div style="padding-bottom: 10px;"></div>
+    
+        <button class="next-button" id="next-button" onclick="nextQuestion()">Próximo</button>
+        
+        <div style="padding-bottom: 20px;"></div>
+
+        
+    </div>
+
+    
+
+
+    <script src="js/PEEjqPdEBFu5.js"></script>
+
+
+
+
+    <script>
+        document.querySelectorAll('.quiz-options button').forEach(button => {
+            button.addEventListener('click', () => {
+                document.querySelectorAll('.quiz-options button').forEach(btn => btn.style.borderColor = '#ccc');
+                button.style.borderColor = '#ffe600';
+                button.style.backgroundColor = '#DBE2FF';
+            });
+        });
+    </script>
+
+
+<script src="js/WccaVFNct240.js" data-utmify-prevent-subids="" async="" defer=""></script>
+
+<script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" data-cf-beacon="{" rayid":"90d39eed5efe0e6c","version":"2025.1.0","r":1,"token":"fdda02b72d96466ba24f25504e15e81c","servertiming":{"name":{"cfextpri":true,"cfl4":true,"cfspeedbrain":true,"cfcachestatus":true}}}"="" crossorigin="anonymous"></script>
+</body>
+
+</html>

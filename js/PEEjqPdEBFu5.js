@@ -1,0 +1,86 @@
+function showAd2() {
+    document.getElementById('p1').style.display = 'none';
+    document.getElementById('p2').style.display = 'block';
+
+    document.getElementById('progress1').style.display = 'none';
+    document.getElementById('progress2').style.display = 'block';
+}
+
+function showAd3() {
+    document.getElementById('p2').style.display = 'none';
+    document.getElementById('p3').style.display = 'block';
+
+    document.getElementById('progress2').style.display = 'none';
+    document.getElementById('progress3').style.display = 'block';
+}
+
+function showAd4() {
+    document.getElementById('p3').style.display = 'none';
+    document.getElementById('p4').style.display = 'block';
+
+    document.getElementById('progress3').style.display = 'none';
+    document.getElementById('progress4').style.display = 'block';
+}
+
+function showAd5() {
+    document.getElementById('p4').style.display = 'none';
+    document.getElementById('p5').style.display = 'block';
+
+    document.getElementById('progress4').style.display = 'none';
+    document.getElementById('progress5').style.display = 'block';
+}
+
+function showAd6() {
+    document.getElementById('p5').style.display = 'none';
+    document.getElementById('p6').style.display = 'block';
+    document.getElementById('respondaeganhe').style.display = 'none';
+    document.getElementById('barradeprogresso').style.display = 'none';
+
+    document.getElementById('progress4').style.display = 'none';
+    document.getElementById('progress5').style.display = 'block';
+}
+
+let currentQuestion = 1;
+const totalQuestions = 6;
+
+document.addEventListener("DOMContentLoaded", function () {
+    updateProgress();
+});
+
+function nextQuestion() {
+    // Se o usuário já estiver na última pergunta e clicar novamente, redireciona
+    if (currentQuestion === totalQuestions) {
+        window.location.href = "/roleta";
+        return;
+    }
+
+    // Esconde a pergunta atual
+    document.getElementById(`question${currentQuestion}`).style.display = 'none';
+    currentQuestion++;
+    document.getElementById(`question${currentQuestion}`).style.display = 'block';
+    updateProgress();
+
+    // Atualiza botão para "Resgatar" na última pergunta
+    if (currentQuestion === totalQuestions) {
+        document.getElementById('next-button').textContent = 'Resgatar';
+    }
+
+    // Chama função de transição conforme a pergunta
+    if (currentQuestion === 2) {
+        showAd2();
+    } else if (currentQuestion === 3) {
+        showAd3();
+    } else if (currentQuestion === 4) {
+        showAd4();
+    } else if (currentQuestion === 5) {
+        showAd5();
+    } else if (currentQuestion === 6) {
+        showAd6();
+    }
+}
+
+function updateProgress() {
+    const progressPercentage = (currentQuestion / totalQuestions) * 100;
+    document.getElementById('progress').style.width = `${progressPercentage}%`;
+    document.getElementById('progress-text').textContent = `${Math.round(progressPercentage)} %`;
+}
